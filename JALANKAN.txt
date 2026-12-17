@@ -1,0 +1,3 @@
+Uji lokal: jalankan  python -m http.server 8000  di folder ini, lalu buka http://localhost:8000
+(jangan klik dua kali index.html; model 3D diblokir browser lewat file://).
+Panduan hosting lengkap ada di README.md (jangan lupa mengganti GANTI-DOMAIN-ANDA).
